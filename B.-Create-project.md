@@ -26,3 +26,9 @@ Add dependencies to your project. In this case I added Spring Web, Spring Data J
 Generate the project
 
 ![](https://raw.githubusercontent.com/miguemesen/spring-boot-tutorial/main/images/generate.png)
+
+
+## Step 6
+Test the project, to test if everything is ok, go to the pom.xml and comment the dependency below
+
+![](https://raw.githubusercontent.com/miguemesen/spring-boot-tutorial/main/images/dependency_comment.png)
