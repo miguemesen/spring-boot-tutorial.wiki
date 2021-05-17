@@ -1,7 +1,10 @@
 ## Step 1
-![](https://raw.githubusercontent.com/miguemesen/spring-boot-tutorial/main/images/Spring_Logo.png)
 
 Head to [Spring Initializer](https://start.spring.io/)
+
+
+![](https://raw.githubusercontent.com/miguemesen/spring-boot-tutorial/main/images/Spring_Logo.png)
+
 
 
 ## Step 2
