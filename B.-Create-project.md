@@ -29,6 +29,8 @@ Generate the project
 
 
 ## Step 6
-Test the project, to test if everything is ok, go to the pom.xml and comment the dependency below
+To test if everything is ok, go to the pom.xml inside the generated project and comment the dependency below
 
 ![](https://raw.githubusercontent.com/miguemesen/spring-boot-tutorial/main/images/dependency_comment.png)
+
+Then head to your application and run main.
