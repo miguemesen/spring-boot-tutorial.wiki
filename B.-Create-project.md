@@ -20,3 +20,9 @@ Add your metadata, select Jar packaging and the Java version you want.
 Add dependencies to your project. In this case I added Spring Web, Spring Data JPA and PostgreSQL Driver.
 
 ![](https://raw.githubusercontent.com/miguemesen/spring-boot-tutorial/main/images/dependencies.png)
+
+
+## Step 5
+Generate the project
+
+![](https://raw.githubusercontent.com/miguemesen/spring-boot-tutorial/main/images/generate.png)
