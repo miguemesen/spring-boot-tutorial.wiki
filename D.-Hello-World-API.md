@@ -1,4 +1,1 @@
-`	@GetMapping
-	public String hello(){
-		return "Hello World";
-	}`
+![](https://raw.githubusercontent.com/miguemesen/spring-boot-tutorial/main/images/helloWorld.png)
